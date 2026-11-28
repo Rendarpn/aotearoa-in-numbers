@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aotearoa in Numbers — New Zealand's statistics, made plain</title>
+<meta name="description" content="New Zealand's national statistics, made plain: population, economy, prices, work and all 16 regions — every figure sourced and dated.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314532d'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23c9a227' font-family='sans-serif' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <span class="brand-mark">NZ · 2024</span>
+    <h1>AOTEAROA IN NUMBERS</h1>
+    <p class="tagline">New Zealand's national statistics, made plain.</p>
+  </div>
+  <nav class="main-nav" aria-label="Sections">
+    <a href="#/overview" data-route="overview">Overview</a>
+    <a href="#/people" data-route="people">People</a>
+    <a href="#/economy" data-route="economy">Economy</a>
+    <a href="#/prices" data-route="prices">Prices</a>
+    <a href="#/work" data-route="work">Work &amp; you</a>
+    <a href="#/regions" data-route="regions">Regions</a>
+    <a href="#/sources" data-route="sources">Sources</a>
+  </nav>
+</header>
+
+<main class="wrap" id="view" aria-live="polite">
+  <noscript><p>This site draws its charts and tables with JavaScript. Please enable JavaScript to explore
+  New Zealand's statistics — every figure is sourced on the <a href="#/sources">Sources</a> page.</p></noscript>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Aotearoa in Numbers</strong> — an independent statistics site. Not affiliated with Stats NZ
+    (Tatauranga Aotearoa) or the New Zealand Government. Every figure on this site carries its source
+    and year; all figures were checked on 28 Nov 2026.</p>
+    <p>Data: World Bank, World Development Indicators (via the public World Bank API) ·
+    Stats NZ, Census 2023 · Stats NZ, Subnational population estimates, June 2025.</p>
+    <p><a href="#/sources">Sources &amp; method</a> · <a href="#/overview">Back to the overview</a></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="regions.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
